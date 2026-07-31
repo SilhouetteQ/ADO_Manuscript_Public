@@ -1,0 +1,14 @@
+# ---- Receptors for Cyclooxygenase (COX) Pathway Mediators ----
+Ptgdr1 # Agonist: Prostaglandin D2 (PGD2)
+Ptgdr2 # Agonist: Prostaglandin D2 (PGD2)
+Ptger2 # Agonist: Prostaglandin E2 (PGE2)
+Ptger4 # Agonist: Prostaglandin E2 (PGE2)
+Tbxa2r # Agonist: Thromboxane A2 (TXA2)
+
+# ---- Receptors for Lipoxygenase (LOX) Pathway Mediators ----
+Ltb4r1 # Agonist: Leukotriene B4 (LTB4)
+Cysltr1 # Agonists: Leukotriene C4 (LTC4), Leukotriene D4 (LTD4)
+Cysltr2 # Agonists: Leukotriene C4 (LTC4), Leukotriene D4 (LTD4)
+
+# ---- Receptor for Platelet-Activating Factor (PAF) Pathway ----
+Ptafr # Agonist: Platelet-Activating Factor (PAF)

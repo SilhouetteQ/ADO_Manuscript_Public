@@ -1,0 +1,32 @@
+# ---- Liberation of Precursor Fatty Acids ----
+Pla2g4a
+Pla2g6
+Dagla
+Daglb
+Napepl
+
+# ---- Cyclooxygenase (COX) Pathway ----
+Ptgs1
+Ptgs2
+Hpgds
+Ptgds
+Ptges
+Ptges2
+Ptges3
+Tbxas1
+
+# ---- Lipoxygenase (LOX) Pathway ----
+Alox5
+Alox5ap
+Ltc4s
+Lta4h
+Alox12
+Alox15
+
+# ---- Platelet-Activating Factor (PAF) Pathway ----
+Lpcat1
+Lpcat2
+
+# ---- Cytochrome P450 (CYP) Pathway ----
+Cyp2j5
+Cyp2j6

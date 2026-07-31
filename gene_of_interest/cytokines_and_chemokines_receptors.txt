@@ -1,0 +1,77 @@
+# ---- Chemokine Superfamily Receptors ----
+Ccr1 # Agonists: Ccl3, Ccl5, Ccl7
+Ccr2 # Agonists: Ccl2, Ccl7, Ccl8, Ccl12
+Ccr3 # Agonists: Ccl5, Ccl7, Ccl11, Ccl24
+Ccr5 # Agonists: Ccl3, Ccl4, Ccl5
+Cxcr2 # Agonists: Cxcl1, Cxcl2, Cxcl3, Cxcl5
+Cxcr3 # Agonists: Cxcl9, Cxcl10, Cxcl11
+Cxcr4 # Agonist: Cxcl12
+Xcr1 # Agonist: Xcl1
+Cx3cr1 # Agonist: Cx3cl1
+
+# ---- Interleukin (IL) Family Receptors ----
+Il1r1/Il1rap # Agonists: Il1a, Il1b, Il1f10
+Il2rg # Part of receptors for Il2, Il4, Il7, Il9, Il15
+Il3ra/Csf2rb/Csf2rb2 # Agonist: Il3
+Il4ra # Agonists: Il4, Il13
+Il5ra/Csf2rb/Csf2rb2 # Agonist: Il5
+Il6r/Il6st # Agonist: Il6
+Il9r # Agonist: Il9
+Il10ra/Il10rb # Agonist: Il10
+Il12rb1/Il12rb2 # Agonists: Il12a, Il12b
+Il17ra/Il17rc # Agonists: Il17a, Il17f
+Il18r1/Il18rap # Agonist: Il18
+Il1rl1 # Agonist: Il33
+Il20ra/Il20rb # Agonists: Il19, Il20, Il24
+Il22ra1/Il10rb # Agonist: Il22
+Il23r/Il12rb1 # Agonists: Il23a, Il12b
+Il27ra/Il6st # Agonist: Il27
+Osmr/Il31ra # Agonist: Il31
+
+# ---- Tumor Necrosis Factor (TNF) Superfamily Receptors ----
+Tnfrsf1a # Agonists: Tnf, Lta
+Tnfrsf1b # Agonist: Tnf
+Tnfrsf4 # Agonist: Tnfsf4
+Tnfrsf9 # Agonist: Tnfsf9
+Tnfrsf10b # Agonist: Tnfsf10
+Fas # Agonist: Fasl
+Cd40 # Agonist: Cd40lg
+
+# ---- Interferon (IFN) Family Receptors ----
+Ifnar1/Ifnar2 # Agonists: Ifna (all subtypes), Ifnb1
+Ifngr1/Ifngr2 # Agonist: Ifng
+Ifnlr1/Il10rb # Agonists: Ifnl2, Ifnl3
+
+# ---- Transforming Growth Factor Beta (TGF-β) Superfamily Receptors ----
+Tgfbr1/Tgfbr2 # Agonists: Tgfb1, Tgfb2, Tgfb3
+Bmpr1a/Bmpr2/Acvr2a # Agonists: Bmp2, Bmp4, Bmp7
+Acvr1b/Acvr2a/Acvr2b # Agonists: Inhba, Inhbb
+
+# ---- Colony-Stimulating Factors (CSFs) Receptors ----
+Csf1r # Agonists: Csf1, Il34
+Csf2ra/Csf2rb/Csf2rb2 # Agonist: Csf2
+Csf3r # Agonist: Csf3
+
+# ---- Wnt Family Receptors ----
+Fzd1-10/Lrp5/Lrp6 # Agonists: Wnt1, Wnt3a, Wnt5a, etc.
+
+# ---- Other Growth Factors & Hormones Receptors ----
+Kit # Agonist: Kitl
+Flt3 # Agonist: Flt3l
+Egfr # Agonists: Tgfa, Areg
+Kdr # Agonist: Vegfa
+Flt1 # Agonists: Vegfa, Vegfb
+Pdgfra/Pdgfrb # Agonists: Pdgfa, Pdgfb
+Lifr # Agonist: Lif
+Osmr # Agonist: Osm
+Mpl # Agonist: Thpo
+Crlf2/Il7r # Agonist: Tslp
+Ednra # Agonist: Edn1
+Hgfr # Agonist: Hgf
+Tek # Agonists: Angpt1, Angpt2
+
+# ---- Other Secreted Proteins & Cytokines Receptors ----
+Ager # Agonist: Hmgb1
+Cd74 # Agonist: Mif
+Tlr2/Tlr4 # Agonist: Hmgb1
+Itga4/Itgb7 # Agonist: VCAM-1
